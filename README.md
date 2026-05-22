@@ -1,10 +1,10 @@
-# Arvutite Parandamine — Põhikooli IT Tugi
+# Arvutite Parandamine
 
-Vabatahtlik IT-tugi põhikoolis — arvutite diagnostika ja parandamine koos sõbraga.
+Arvutite diagnostika ja parandamine koos sõbraga — nii koolis vabatahtliku IT-toena kui ka isiklikult vanade arvutite taastamisel.
 
 ## Mida tegime
 
-Aitasime õpetajatel ja kaasõpilastel lahendada igapäevaseid arvutiprobleeme. Tegime diagnostikat, parandasime tarkvara- ja riistvaraprobleeme ning selgitasime kasutajatele lahendusi.
+Aitasime õpetajatel ja kaasõpilastel lahendada igapäevaseid arvutiprobleeme koolis. Lisaks taastasime ja uuendasime vanemaid arvuteid — puhastasime riistvara, vahetasime komponente ja installirisime operatsioonisüsteeme uuesti.
 
 ## Levinumad probleemid ja lahendused
 
